@@ -1,8 +1,8 @@
 # The Cat Clearly Did Not Knock Over That Mug
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-000000)](https://make.fun)
-[![entry](https://img.shields.io/badge/entry-1024x1024_PNG-blue)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/yangguang155/makefun-x-cat-mug-innocent/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/yangguang155/makefun-x-cat-mug-innocent/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
 
 One square picture for the make.fun bounty "The Cat Clearly Did Not Knock
 Over That Mug": a chubby orange tabby sitting on a kitchen table with both

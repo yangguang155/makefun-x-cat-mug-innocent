@@ -21,6 +21,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def main() -> None:
     here = os.path.dirname(os.path.abspath(__file__))
     source = os.path.join(here, "entry.png")
+    # Gate self-check: whole PNG, 1024x1024, at most 1 MiB. Fail loudly
+    # here rather than shipping an image the scorer would mark invalid.
+    with open(source, "rb") as fh:
+        header = fh.read(24)
+    if header[:8] != b"\x89PNG\r\n\x1a\n":
+        raise SystemExit("entry.png is not a PNG")
+    width = int.from_bytes(header[16:20], "big")
+    height = int.from_bytes(header[20:24], "big")
+    if (width, height) != (1024, 1024):
+        raise SystemExit(f"entry.png is {width}x{height}, gate wants 1024x1024")
+    if os.path.getsize(source) > 1024 * 1024:
+        raise SystemExit("entry.png exceeds the 1 MiB gate")
     os.makedirs("/output", exist_ok=True)
     shutil.copyfile(source, "/output/entry.png")
 
